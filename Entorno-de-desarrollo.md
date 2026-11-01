@@ -16,7 +16,7 @@ direnv allow        # si usas direnv, carga el entorno solo
 nix develop
 ```
 
-El `flake.nix` del repo instala: .NET 8 SDK, GitHub CLI (`gh`), AWS CLI v2, cliente de PostgreSQL (`psql`).
+El `flake.nix` del repo instala: .NET 10 SDK, GitHub CLI (`gh`), AWS CLI v2, cliente de PostgreSQL (`psql`).
 
 ## Base de datos
 

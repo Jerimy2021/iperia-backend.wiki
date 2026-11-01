@@ -2,10 +2,11 @@
 
 API de IperIA: autenticación, evidencias, IPERC, órdenes de trabajo, auditoría y notificaciones.
 
-Backend en **.NET 8**, pensado para desplegarse como **serverless en AWS**, con **PostgreSQL** como base de datos.
+Backend en **.NET 10**, pensado para desplegarse como **serverless en AWS**, con **PostgreSQL** como base de datos.
 
 ## Páginas
 
+- [Sprint 1](Sprint-1) — tareas de esta semana
 - [Arquitectura](Arquitectura)
 - [Convenciones de Git](Convenciones-de-Git)
 - [Entorno de desarrollo](Entorno-de-desarrollo)
